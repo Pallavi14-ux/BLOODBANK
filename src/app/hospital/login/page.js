@@ -89,12 +89,12 @@ export default function HospitalLogin() {
   Billing Status:{" "}
   <span
     className={
-      hospital.billing_status === "success"
+      hospitalData?.billing_status === "success"
         ? "text-success fw-bold"
         : "text-warning fw-bold"
     }
   >
-    {hospital.billing_status}
+    {hospitalData?.billing_status||"Pending"}
   </span>
 </p>
           </ul>

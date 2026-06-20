@@ -14,7 +14,7 @@ export async function POST(req) {
     const connection = await mysql.createConnection({
       host: "localhost",
       user: "root",
-      password: "633010",
+      password: "Shetty@14",
       database: "blood_bank", // change if yours differs
     });
 

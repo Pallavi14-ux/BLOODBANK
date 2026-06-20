@@ -5,7 +5,7 @@ import mysql from "mysql2/promise";
 const pool = mysql.createPool({
   host: "localhost",
   user: "root",
-  password: "633010", // 🔸 add your MySQL password if you have one
+  password: "Shetty@14", // 🔸 add your MySQL password if you have one
   database: "blood_bank",
 });
 

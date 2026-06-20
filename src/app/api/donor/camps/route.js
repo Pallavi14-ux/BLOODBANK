@@ -5,7 +5,7 @@ export async function GET() {
     const db = await mysql.createConnection({
       host: "localhost",
       user: "root",
-      password: "633010",
+      password: "Shetty@14",
       database: "blood_bank",
     });
 
